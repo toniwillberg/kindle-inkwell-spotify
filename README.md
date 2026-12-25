@@ -34,9 +34,6 @@ Needs Spotify Premium.
 
        python3 /root/spotify/spotify_remote.py login YOUR_CLIENT_ID
 
-The login is kept in `/root/.config/spotify-remote` on the Kindle. Keep it
-private, and don't commit it.
-
 ## Files
 
 | File | What it does |
@@ -64,14 +61,10 @@ with:
 
 ## Tests
 
-They need Linux, Pillow and openssl. On Linux:
+They need Python 3, Pillow and openssl, and run on Linux and macOS:
 
     python3 -m pip install pillow
     sh tests/run.sh
-
-On a Mac, with Docker:
-
-    docker run --rm -v "$PWD":/p -w /p python:3 sh -c "pip install pillow && sh tests/run.sh"
 
 ## When something is wrong
 

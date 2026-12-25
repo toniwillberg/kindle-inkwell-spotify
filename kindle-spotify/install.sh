@@ -33,7 +33,8 @@ else
     grep -Ev '^[[:space:]]*(server|token|refresh_minutes)[[:space:]]*=' "$CONF" > "$CONF.new" || true
     printf 'refresh_minutes = 1\nserver = http://127.0.0.1:8765\ntoken = %s\n' "$(cat "$DEST/token")" >> "$CONF.new"
     mv "$CONF.new" "$CONF"
-    sed -i 's#|/usr/local/bin/dashboard$#|/usr/local/bin/spotify-dashboard#' "$APPS"
+    sed 's#|/usr/local/bin/dashboard$#|/usr/local/bin/spotify-dashboard#' "$APPS" > "$APPS.new"
+    mv "$APPS.new" "$APPS"
 fi
 # Servers from before an update would keep running the old version.
 [ -n "$P" ] || pkill -f '/root/spotify/(spotify|dashboard)_server.py' || true

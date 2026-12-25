@@ -1,5 +1,5 @@
 #!/bin/sh
-# Runs all tests against a simulated Kindle, Spotify and speakers. Linux only.
+# Runs all tests against a simulated Kindle, Spotify and speakers.
 set -e
 cd "$(dirname "$0")/.."
 export PYTHONPATH="$PWD/kindle-spotify" PYTHONDONTWRITEBYTECODE=1
