@@ -73,8 +73,6 @@ On a Mac, with Docker:
 
     docker run --rm -v "$PWD":/p -w /p python:3 sh -c "pip install pillow && sh tests/run.sh"
 
-GitHub Actions runs the same tests on every push (`.github/workflows/tests.yml`).
-
 ## When something is wrong
 
     tail -20 /tmp/spotify.log                  the app's log, on the Kindle
