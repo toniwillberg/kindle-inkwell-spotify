@@ -14,7 +14,6 @@ Inkwell's Dashboard. Plain Python and shell, with nothing to compile.
 - [Inkwell](https://github.com/pragyaangaur/inkwell) installed on the Kindle
   (used on 1.9.0-beta.5). The app and the Dashboard integration rely on it.
 - Wi-Fi on the Kindle for the first install, to download Pillow and a Thai font.
-- `ssh` and `scp` on your computer, to deploy.
 - A Spotify Premium account and a Spotify developer app for the one-time login.
 
 ## Install or update
